@@ -5,9 +5,8 @@ My homework solutions for the 2026 cohort of [DataTalksClub&#39;s Machine Learni
 Each module has its own folder with:
 
 - `homework.md`: the assignment questions
-- `homework.yaml`: assignment metadata (deadline, submission form)
 - `homeworkNN.ipynb`: my solution notebook
-- the datasets, scripts, models and manifests the module needs
+- the datasets, scripts, models, and manifests the module needs
 
 ## Modules
 
